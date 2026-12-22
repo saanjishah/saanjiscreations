@@ -1,5 +1,31 @@
 [
   {
+    "id": "american-buttercream",
+    "name": "Classic American Buttercream",
+    "category": "Frosting",
+    "yield": "Covers about 12-16 cookies",
+    "pan": "",
+    "temperature": "",
+    "time": "",
+    "ingredients": [
+      "1 cup (227 g) unsalted butter, softened",
+      "3 to 3½ cups (360-420 g) powdered sugar, sifted",
+      "1-2 tbsp milk or heavy cream",
+      "1 tsp vanilla extract",
+      "Pinch of salt"
+    ],
+    "steps": [
+      "Beat the butter on medium for 2-3 minutes until pale and creamy.",
+      "Add the powdered sugar a cup at a time on low, then mix on medium until smooth.",
+      "Add vanilla and salt, then 1 tbsp milk. Beat 1-2 minutes.",
+      "Add more milk a teaspoon at a time until spreadable."
+    ],
+    "usedFor": [
+      "50 cookies (made 3/4 of the recipe)"
+    ],
+    "source": ""
+  },
+  {
     "id": "coffee-swirl-vanilla-tiramisu-cake",
     "name": "Coffee Swirl Vanilla Tiramisu Cake",
     "category": "Cakes",
