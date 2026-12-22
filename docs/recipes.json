@@ -1,0 +1,64 @@
+[
+  {
+    "id": "banana-bread",
+    "name": "Eggless Chocolate Chip Banana Bread",
+    "category": "Breads",
+    "yield": "1 loaf",
+    "pan": "Loaf pan",
+    "temperature": "180°C",
+    "time": "30–35 min",
+    "ingredients": [
+      "3/4 cup All Purpose Flour / Maida",
+      "1/2 cup Sugar",
+      "1/4 cup Butter / Oil",
+      "1 tsp Vanilla Essence",
+      "1/2 tsp Baking Soda",
+      "1/2 tsp Baking Powder",
+      "1 cup Banana mashed",
+      "2 tbsp Chocolate Chips"
+    ],
+    "steps": [
+      "Preheat the oven to 180 degree centigrade. Grease a loaf pan.",
+      "Firstly mash the bananas. The mashed bananas should measure up to one cup.",
+      "Put the mashed bananas in a bowl. Add butter/oil and sugar.",
+      "Mix them together till the sugar melts. Now add vanilla essence.",
+      "In a separate bowl, sieve together flour, baking powder and baking soda. Add chocolate chips and mix so that the chocolate chips get coated with the flour. (This step is important as it prevents the chocolate chips from sinking to the bottom of the cake)",
+      "Now add the dry ingredients into the wet ingredients. Mix nicely with the help of a spatula.",
+      "Pour this batter into the loaf pan. Add some chocolate chips on the top.",
+      "Bake it for 30-35 minutes at 180 degree centigrade or till a toothpick inserted into the center of the cake comes out clean."
+    ],
+    "usedFor": [],
+    "source": "https://delightedbaking.com/eggless-chocolate-chips-banana-bread/"
+  },
+  {
+    "id": "chocolate-chip-cookies",
+    "name": "Eggless Chocolate Chip Cookies",
+    "category": "Cookies",
+    "yield": "12 cookies",
+    "pan": "Lined baking sheet",
+    "temperature": "350°F",
+    "time": "About 12 min, after 30+ min chilling",
+    "ingredients": [
+      "1/2 cup Salted butter, softened",
+      "1/4 cup White sugar",
+      "3/4 cup Light light brown sugar, lightly packed",
+      "1/4 cup Water, room temperature",
+      "2 tsp Vanilla extract",
+      "1 3/4 cup All-purpose flour, spooned and leveled",
+      "3/4 tsp Baking soda",
+      "1/4 tsp Baking powder",
+      "1/2 tsp Salt",
+      "1 cup Chocolate chips (I use 1/2 cup dark and 1/2 cup semi-sweet)"
+    ],
+    "steps": [
+      "Cream together softened butter and sugars for several minutes until light and fluffy, scraping down the sides.",
+      "Gradually add in water and vanilla extract and beat to combine. (The water will cause the mixture to appear curdled. Turn your mixer on medium-high and beat for a few more minutes to bring the ingredients back together.).",
+      "To a mixing bowl, add dry ingredients including flour, baking soda, baking powder and salt.",
+      "Stir in the chocolate chips and chill the cookie dough in the fridge for 30 minutes or more.",
+      "Use a cookie scoop or spoon to portion out the dough to 2\" balls. Place on a parchment lined baking sheet and bake on the center rack at 350F until the edges are golden brown, for about 12 minutes. The cookie centers will look puffy and under-baked, but trust the process!",
+      "Let the cookies cool to set. They will flatten out and continue cooking after they're removed from the oven. Wait until the cookies are set, 5 minutes or so, before transferring so they don't fall apart."
+    ],
+    "usedFor": [],
+    "source": ""
+  }
+]
