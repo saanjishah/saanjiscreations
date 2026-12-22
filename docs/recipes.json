@@ -1,5 +1,46 @@
 [
   {
+    "id": "brown-butter-chocolate-chip-cookies",
+    "name": "Brown Butter Chocolate Chip Cookies",
+    "category": "Cookies",
+    "yield": "14 cookies",
+    "pan": "Two large cookie sheets lined with parchment paper",
+    "temperature": "375°F",
+    "time": "8-10 minutes",
+    "ingredients": [
+      "10 tablespoon (140g) unsalted butter",
+      "1 ½ cups (215g) unbleached all-purpose flour",
+      "¾ teaspoon baking soda",
+      "heaped ½ teaspoon salt",
+      "⅔ cup (145g) packed light brown sugar",
+      "⅓ cup (65g) granulated sugar",
+      "1 tbsp flaxseed powder",
+      "3 tbsp water",
+      "1 tablespoon (15ml) milk",
+      "1 teaspoon (5ml) pure vanilla extract",
+      "3 oz (85g) dark chocolate, coarsely chopped into chunks, plus extra for topping",
+      "½ cup (85g) semisweet chocolate chips",
+      "flaky sea salt (optional, for topping)"
+    ],
+    "steps": [
+      "Brown the butter in a 1-quart stainless steel saucepan for about 8-10 minutes, until brown specks and a dense golden foam form at the surface. Immediately pour into a large mixing bowl and cool for 20-30 minutes, until just warmer than room temperature (32-34°C or 90-93°F).",
+      "Whisk the flour, baking soda and salt in a medium bowl.",
+      "Mix the flaxseed powder with the water.",
+      "Gently mix the cooled brown butter with both sugars until it looks like thick wet sand. You can also use a handheld mixer, or a stand mixer with the paddle attachment on medium speed for 20 seconds.",
+      "Add the flax mixture, milk and vanilla and mix until well incorporated and creamy-looking. Do not beat vigorously.",
+      "Fold in the flour mixture or mix on low until just mostly combined. Add the chocolate chunks and chips before all the flour is incorporated, and mix until evenly distributed.",
+      "Cover and refrigerate the dough for 1-4 hours (minimum 2 hours is best; 1 hour in a pinch).",
+      "Preheat the oven to 375°F and line two large cookie sheets with parchment paper.",
+      "Using a 1.35-oz cookie scoop, portion the dough into 14 pieces (about 2 oz or 56g each) and roll into smooth balls. Place 3 inches apart and press extra chocolate chunks on top if you wish. Do not flatten.",
+      "Bake for 8-10 minutes, until golden on top, browned around the edges and soft in the middle.",
+      "Cool on the baking sheet for 2 minutes, then transfer to a wire rack. Top with flaky sea salt if you wish."
+    ],
+    "usedFor": [
+      "24 cookies"
+    ],
+    "source": ""
+  },
+  {
     "id": "american-buttercream",
     "name": "Classic American Buttercream",
     "category": "Frosting",
