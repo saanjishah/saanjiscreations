@@ -1,5 +1,56 @@
 [
   {
+    "id": "vegan-berry-vanilla-layer-cake",
+    "name": "Vegan Berry Vanilla Layer Cake",
+    "category": "Cakes",
+    "yield": "Two 5-inch layers",
+    "pan": "Two 5-inch round cake pans",
+    "temperature": "350°F/177°C",
+    "time": "25-32 minutes",
+    "ingredients": [
+      "For the Vanilla Cake:",
+      "135 g all-purpose flour",
+      "150 g granulated sugar",
+      "1½ tbsp cornstarch",
+      "1⅛ tsp baking powder",
+      "⅜ tsp baking soda",
+      "⅜ tsp salt",
+      "¾ cup plant-based milk (soy works well)",
+      "5 tbsp neutral oil",
+      "1½ tbsp distilled white vinegar",
+      "2¼ tsp vanilla extract",
+      "For the Berry Filling:",
+      "5 oz frozen mixed berries (or fresh)",
+      "38 g granulated sugar",
+      "1½ tsp lemon juice",
+      "1 tbsp cornstarch",
+      "1 tbsp water",
+      "For the Vanilla Frosting:",
+      "¼ cup vegan butter, stick style",
+      "¼ cup vegetable shortening",
+      "180 g confectioners' sugar, sifted",
+      "¾ tsp vanilla extract",
+      "1½ tsp plant-based milk",
+      "Optional Garnishes:",
+      "fresh berries",
+      "fresh mint leaves"
+    ],
+    "steps": [
+      "Preheat the oven to 350°F/177°C. Grease two 5-inch round pans with non-stick baking spray and line the bottoms with parchment circles.",
+      "Sift together the flour, cake sugar, cake cornstarch, baking powder, baking soda and salt in a large bowl. Whisk well.",
+      "In a separate bowl or measuring glass, whisk the plant-based milk, oil, vinegar and cake vanilla extract until emulsified.",
+      "Once the oven is fully preheated, pour the wet mixture into the dry and mix until just combined. Divide evenly between the pans (fill each about ½ to ⅔ full). Bake 25-32 minutes, without opening the oven early, until a toothpick comes out clean or with a few cooked crumbs.",
+      "Cool in the pans on a rack for 10 minutes. Run a knife around the edges, turn out onto the rack and leave the parchment on. Cool completely, then wrap in plastic and chill flat in the fridge.",
+      "Make the berry filling: simmer the berries, filling sugar and lemon juice in a small pot over medium heat for 5-8 minutes until the berries break down. Stir the filling cornstarch with the water, add it to the pot and cook 1-2 minutes until thick. Cool completely.",
+      "Make the frosting: beat the vegan butter and shortening until smooth and fluffy. Gradually add the confectioners' sugar, then the frosting vanilla extract and plant-based milk. Beat 2-3 minutes until light and spreadable.",
+      "Assemble: peel off the parchment. Place one layer on a plate, spread with a ring of frosting (to hold the filling in), fill with berry filling, then top with the second layer. Frost and garnish with fresh berries and mint if you like."
+    ],
+    "usedFor": [
+      "2 layers of 5-inch cake"
+    ],
+    "source": "https://crumbsandcaramel.com/vegan-berry-vanilla-layer-cake/"
+  },
+  {
     "id": "brown-butter-chocolate-chip-cookies",
     "name": "Brown Butter Chocolate Chip Cookies",
     "category": "Cookies",
@@ -38,7 +89,7 @@
     "usedFor": [
       "24 cookies"
     ],
-    "source": ""
+    "source": "https://scientificallysweet.com/the-best-chewy-brown-butter-chocolate-chip-cookies/"
   },
   {
     "id": "american-buttercream",
