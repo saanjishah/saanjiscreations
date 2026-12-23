@@ -1,5 +1,36 @@
 [
   {
+    "id": "vegan-matcha-cookies",
+    "name": "Vegan Matcha Cookies",
+    "category": "Cookies",
+    "yield": "12 cookies",
+    "pan": "Parchment-lined baking sheet",
+    "temperature": "350°F",
+    "time": "8-10 minutes",
+    "ingredients": [
+      "1 cup (120 grams) gluten-free measure-for-measure flour (or regular all-purpose flour)",
+      "1½ teaspoons matcha powder",
+      "½ teaspoon baking powder",
+      "½ teaspoon baking soda",
+      "⅛ teaspoon salt",
+      "½ cup sugar",
+      "¼ cup canola oil",
+      "3 Tablespoons water",
+      "1 teaspoon vanilla extract"
+    ],
+    "steps": [
+      "Preheat the oven to 350°F and line a baking sheet with parchment.",
+      "Combine the flour, matcha, baking powder, baking soda and salt in a medium bowl. Sift in the matcha if you want to avoid dark green spots.",
+      "In a small bowl, whisk the sugar, oil, water and vanilla until completely combined, about 2-3 minutes.",
+      "Fold the wet mixture into the dry mixture until a dough forms. It will be slightly wetter than typical cookie dough. If it's too wet to handle, chill it for about 30 minutes.",
+      "Scoop portions with a cookie scoop or heaping tablespoon and place them about 3 inches apart on the baking sheet.",
+      "Bake for 8-10 minutes.",
+      "Move to a cooling rack and let cool."
+    ],
+    "usedFor": [],
+    "source": "https://www.easychickpeasy.com/vegan-matcha-cookies/"
+  },
+  {
     "id": "rasmalai-tres-leches-cake",
     "name": "Rasmalai Tres Leches Cake",
     "category": "Cakes",
@@ -54,7 +85,7 @@
     "usedFor": [
       "1 cake in a 9x7 pan"
     ],
-    "source": "Khushboo, Carve Your Craving: https://carveyourcraving.com/rasmalai-tres-leches-cake/ (halved)"
+    "source": "https://carveyourcraving.com/rasmalai-tres-leches-cake/"
   },
   {
     "id": "eggless-chocolate-chip-cookies",
