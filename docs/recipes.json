@@ -1,5 +1,36 @@
 [
   {
+    "id": "eggless-lemon-curd",
+    "name": "Easy Eggless Lemon Curd",
+    "category": "Fillings",
+    "yield": "1 1/2 cups",
+    "pan": "",
+    "temperature": "",
+    "time": "10 minutes, plus chilling",
+    "ingredients": [
+      "1/2 cup (100 g) granulated sugar",
+      "2 tablespoons (20 g) cornstarch",
+      "1/4 teaspoon kosher salt",
+      "1 cup (240 ml) milk",
+      "½ cup (120 ml) fresh lemon juice (about 4-5 lemons)",
+      "1 tablespoon lemon zest",
+      "1-2 drops yellow soft gel paste food color (optional)",
+      "2 tablespoons (30 g) unsalted butter"
+    ],
+    "steps": [
+      "Zest the lemons, then squeeze 1/2 cup of juice and remove any seeds.",
+      "Combine the sugar, cornstarch and salt in a small saucepan.",
+      "Stir in the milk, lemon juice and zest.",
+      "Cook over low heat, whisking constantly, until thick, starting to bubble and coating the back of a wooden spoon. If it isn't thickening, raise the heat and keep whisking.",
+      "Take off the heat and stir in the cubed butter until melted. Add the food color if using.",
+      "Pour into a heatproof bowl, press plastic wrap onto the surface and refrigerate until cold."
+    ],
+    "usedFor": [
+      ""
+    ],
+    "source": "https://mommyshomecooking.com/easy-eggless-lemon-curd/"
+  },
+  {
     "id": "eggless-chocolate-chunk-cookie-cake",
     "name": "Eggless Chocolate Chunk Cookie Cake",
     "category": "Cookies",
