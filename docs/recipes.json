@@ -1,5 +1,42 @@
 [
   {
+    "id": "vegan-blueberry-muffins",
+    "name": "Vegan Blueberry Muffins",
+    "category": "Other",
+    "yield": "12 muffins",
+    "pan": "12-cup muffin pan with liners",
+    "temperature": "180°C (350°F)",
+    "time": "25 minutes (fresh blueberries) or 30 minutes (frozen blueberries)",
+    "ingredients": [
+      "2 ⅓ cups (290g) all-purpose flour, spooned and leveled",
+      "¾ cup (150g) granulated sugar, light brown sugar or coconut sugar",
+      "3 teaspoons baking powder",
+      "2 teaspoons lemon zest (optional)",
+      "½ teaspoon ground cinnamon (optional)",
+      "¼ teaspoon salt",
+      "1 cup (250g) dairy-free milk, room temperature",
+      "½ cup (125g) neutral-flavored oil",
+      "1 tablespoon lemon juice",
+      "1 teaspoon vanilla extract",
+      "1 ¾ cups (260g) fresh or frozen blueberries (do not thaw if frozen)",
+      "2 tablespoons raw demerara sugar, for topping (optional)"
+    ],
+    "steps": [
+      "Preheat the oven to 180°C (350°F) and line a 12-cup muffin pan.",
+      "In a large bowl, mix the flour, sugar, baking powder, salt, and the zest and cinnamon if using, until there are no lumps.",
+      "Add the milk, oil, lemon juice and vanilla. Mix only until just combined.",
+      "Gently fold in most of the blueberries, saving a handful for the tops.",
+      "Divide the batter among the muffin cups.",
+      "Top with the reserved blueberries and demerara sugar, if desired.",
+      "Bake for about 25 minutes with fresh blueberries or 30 minutes with frozen, until a toothpick shows no wet batter (moist crumbs are fine).",
+      "Cool in the pan for 10 minutes, then move to a wire rack."
+    ],
+    "usedFor": [
+      "12 muffins"
+    ],
+    "source": "https://www.rainbownourishments.com/vegan-blueberry-muffins/"
+  },
+  {
     "id": "eggless-royal-icing",
     "name": "Eggless Royal Icing",
     "category": "Frosting",
