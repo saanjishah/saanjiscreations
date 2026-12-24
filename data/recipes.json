@@ -751,5 +751,241 @@
     "photo": null,
     "createdAt": "2026-05-07T03:34:56.845Z",
     "updatedAt": "2026-05-07T03:34:56.845Z"
+  },
+  {
+    "id": "0df8ab54-0291-45d8-bd27-04e01f83fb99",
+    "name": "Classic Vegan Chocolate Cupcakes Recipe",
+    "category": "cupcakes",
+    "emoji": "",
+    "prep": "15 min",
+    "bake": "20 min",
+    "servings": 12,
+    "tags": [
+      "vegan chocolate cupcakes",
+      "baking",
+      "cakes",
+      "dessert",
+      "vegan"
+    ],
+    "description": "Classic vegan chocolate cupcakes topped with the smoothest, silkiest vegan chocolate buttercream and chocolate shavings. Moist, fluffy and mega-chocolatey. The perfect vegan chocolate cupcake recipe.",
+    "sourceUrl": null,
+    "hasVinegar": true,
+    "ingredients": [
+      {
+        "id": "i1",
+        "name": "All Purpose Flour ((188g))",
+        "amount": 1.5,
+        "unit": "cup",
+        "grams": null,
+        "isSubstituted": false,
+        "originalName": null
+      },
+      {
+        "id": "i2",
+        "name": "Cocoa Powder ((43g) Unsweetened)",
+        "amount": 0.5,
+        "unit": "cup",
+        "grams": null,
+        "isSubstituted": false,
+        "originalName": null
+      },
+      {
+        "id": "i3",
+        "name": "White Granulated Sugar ((100g))",
+        "amount": 0.5,
+        "unit": "cup",
+        "grams": null,
+        "isSubstituted": false,
+        "originalName": null
+      },
+      {
+        "id": "i4",
+        "name": "Light light light brown sugar ((100g))",
+        "amount": 0.5,
+        "unit": "cup",
+        "grams": null,
+        "isSubstituted": false,
+        "originalName": null
+      },
+      {
+        "id": "i5",
+        "name": "Baking Soda",
+        "amount": 1,
+        "unit": "tsp",
+        "grams": null,
+        "isSubstituted": false,
+        "originalName": null
+      },
+      {
+        "id": "i6",
+        "name": "Salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "grams": null,
+        "isSubstituted": false,
+        "originalName": null
+      },
+      {
+        "id": "i7",
+        "name": "Soy Milk ( (240ml) or other plant-based milk)",
+        "amount": 1,
+        "unit": "cup",
+        "grams": null,
+        "isSubstituted": false,
+        "originalName": null
+      },
+      {
+        "id": "i8",
+        "name": "Vanilla Extract",
+        "amount": 2,
+        "unit": "tsp",
+        "grams": null,
+        "isSubstituted": false,
+        "originalName": null
+      },
+      {
+        "id": "i9",
+        "name": "Neutral oil ((80ml) or neutral oil)",
+        "amount": 0.333,
+        "unit": "cup",
+        "grams": null,
+        "isSubstituted": false,
+        "originalName": null
+      },
+      {
+        "id": "i10",
+        "name": "Applesauce",
+        "amount": 3,
+        "unit": "tbsp",
+        "grams": null,
+        "isSubstituted": false,
+        "originalName": null
+      },
+      {
+        "id": "i11",
+        "name": "Distilled White Vinegar (or Apple Cider Vinegar)",
+        "amount": 1,
+        "unit": "tbsp",
+        "grams": null,
+        "isSubstituted": true,
+        "originalName": "1 Tbsp Distilled White Vinegar (or Apple Cider Vinegar)"
+      },
+      {
+        "id": "i12",
+        "name": "Vegan Butter ((170g))",
+        "amount": 0.75,
+        "unit": "cup",
+        "grams": null,
+        "isSubstituted": false,
+        "originalName": null
+      },
+      {
+        "id": "i13",
+        "name": "Powdered Sugar ((360g))",
+        "amount": 3,
+        "unit": "cup",
+        "grams": null,
+        "isSubstituted": false,
+        "originalName": null
+      },
+      {
+        "id": "i14",
+        "name": "Cocoa Powder ((63g) Unsweetened)",
+        "amount": 0.75,
+        "unit": "cup",
+        "grams": null,
+        "isSubstituted": false,
+        "originalName": null
+      },
+      {
+        "id": "i15",
+        "name": "Vanilla Extract",
+        "amount": 1,
+        "unit": "tsp",
+        "grams": null,
+        "isSubstituted": false,
+        "originalName": null
+      },
+      {
+        "id": "i16",
+        "name": "Salt",
+        "amount": 0.25,
+        "unit": "tsp",
+        "grams": null,
+        "isSubstituted": false,
+        "originalName": null
+      },
+      {
+        "id": "i17",
+        "name": "2-3 Tbsp Soy Milk (or other plant-based milk)",
+        "amount": 1,
+        "unit": null,
+        "grams": null,
+        "isSubstituted": false,
+        "originalName": null
+      },
+      {
+        "id": "i18",
+        "name": "Vegan Chocolate Shavings (Optional)",
+        "amount": 1,
+        "unit": null,
+        "grams": null,
+        "isSubstituted": false,
+        "originalName": null
+      }
+    ],
+    "steps": [
+      {
+        "title": "Preheat Oven",
+        "text": "Preheat the oven to 350°F (180°C) and line a cupcake tray with cupcake liners. Set aside.",
+        "tip": null,
+        "technique": null
+      },
+      {
+        "title": "Sift Dry Ingredients",
+        "text": "Sift the flour and cocoa into a mixing bowl and add the white and brown sugar, baking soda and salt and mix together.",
+        "tip": null,
+        "technique": null
+      },
+      {
+        "title": "Add & Combine",
+        "text": "Add the soy milk, vanilla, oil, applesauce and vinegar and mix in. Use a hand whisk to whisk out any big lumps.",
+        "tip": null,
+        "technique": null
+      },
+      {
+        "title": "Transfer to Pan",
+        "text": "Divide the batter evenly between the cupcake liners.",
+        "tip": null,
+        "technique": null
+      },
+      {
+        "title": "Place into the oven",
+        "text": "Place into the oven and bake for 20 minutes or until a toothpick inserted into the center of one of the cupcakes comes out clean.",
+        "tip": null,
+        "technique": null
+      },
+      {
+        "title": "Cool",
+        "text": "Let cool for a few minutes and then remove the cupcakes from the cupcake tray and transfer to a wire cooling rack to cool completely.",
+        "tip": null,
+        "technique": null
+      },
+      {
+        "title": "Make Frosting",
+        "text": "Prepare your frosting by adding the vegan butter, powdered sugar, cocoa powder, vanilla and salt to a mixing bowl. Using an electric mixer, start at slow speed, gradually increasing speed. Add in the soy milk slowly, only as much as needed to get the right consistency.",
+        "tip": null,
+        "technique": "vegan-substitutes"
+      },
+      {
+        "title": "When your cupcakes are",
+        "text": "When your cupcakes are cooled, pipe on the frosting and sprinkle with grated vegan chocolate shavings.",
+        "tip": null,
+        "technique": "piping-bag"
+      }
+    ],
+    "photo": null,
+    "createdAt": "2026-05-19T13:22:55.050Z",
+    "updatedAt": "2026-05-19T13:22:55.050Z"
   }
 ]
