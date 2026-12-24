@@ -1,5 +1,43 @@
 [
   {
+    "id": "eggless-banana-chocolate-chip-muffins",
+    "name": "Eggless Banana Chocolate Chip Muffins",
+    "category": "Breads",
+    "yield": "12 muffins",
+    "pan": "Muffin pan with liners",
+    "temperature": "350°F",
+    "time": "20 minutes",
+    "ingredients": [
+      "2 ripe bananas",
+      "1.5 cups all purpose flour (180 grams)",
+      "1 teaspoon baking powder",
+      "½ teaspoon baking soda",
+      "¼ teaspoon ground cinnamon",
+      "pinch ground nutmeg (optional)",
+      "¼ teaspoon salt",
+      "½ cup milk or your choice of vegan milk",
+      "1 teaspoon vanilla extract",
+      "½ cup brown sugar (100 grams)",
+      "½ cup oil (vegetable or canola) or melted butter",
+      "¼ cup semi sweet chocolate chips"
+    ],
+    "steps": [
+      "Preheat the oven to 350°F and line the muffin pan.",
+      "Toss the chocolate chips with a little flour and set aside.",
+      "Mash the bananas in a large bowl until gooey.",
+      "Whisk in the milk, oil or butter, brown sugar and vanilla until the sugar dissolves.",
+      "Sift in the flour, baking powder, baking soda, cinnamon, nutmeg and salt. Add the chocolate chips.",
+      "Fold with a spatula until just combined. Do not overmix.",
+      "Scoop the batter into the lined pan. Sprinkle extra chocolate chips on top if you like.",
+      "Bake for 20 minutes, or until a toothpick inserted in the center comes out clean.",
+      "Cool in the pan for about 10 minutes, until you can handle them, then move to a rack."
+    ],
+    "usedFor": [
+      "12 muffins"
+    ],
+    "source": "https://shwetainthekitchen.com/eggless-banana-chocolate-chip-muffins/"
+  },
+  {
     "id": "vegan-blueberry-muffins",
     "name": "Vegan Blueberry Muffins",
     "category": "Other",
