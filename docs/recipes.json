@@ -1,5 +1,35 @@
 [
   {
+    "id": "tiramisu",
+    "name": "Tiramisu",
+    "category": "Other",
+    "yield": "",
+    "pan": "9x13 glass pan",
+    "temperature": "",
+    "time": "",
+    "ingredients": [
+      "1 box graham crackers",
+      "1 box cream cheese, at room temperature",
+      "Powdered sugar (optional 1/3 cup, plus more to taste)",
+      "1 8oz container Cool Whip",
+      "Coffee concoction (coffee and water)",
+      "Chocolate shavings, for garnish",
+      "Maraschino cherries (optional)"
+    ],
+    "steps": [
+      "Prepare the coffee concoction as strong as you like and put it aside. Start by making 1-2 cups and make more as you need. Let it cool.",
+      "Add the Cool Whip and (optional) 1/3 cup powdered sugar to a deep mixing bowl. Beat with a hand mixer on speed 2-3 (not too fast).",
+      "When the cream is ready, fold in the cream cheese and beat until completely mixed. You may add more sugar if it is not sweet enough for your taste.",
+      "When the cream cheese is mixed in, add 1 tablespoon of the cold coffee concoction and mix it in (and Cool Whip, if using).",
+      "Break the graham crackers and keep them ready.",
+      "Dip each cracker in the coffee concoction and place in a 9x13 glass pan. Layer with cream and chocolate shavings, then repeat.",
+      "At the end, you may decorate with maraschino cherries, fresh raspberries or chocolate wafers.",
+      "Refrigerate until served!"
+    ],
+    "usedFor": [],
+    "source": ""
+  },
+  {
     "id": "eggless-banana-chocolate-chip-muffins",
     "name": "Eggless Banana Chocolate Chip Muffins",
     "category": "Breads",
