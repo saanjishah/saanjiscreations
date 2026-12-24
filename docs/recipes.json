@@ -1,5 +1,30 @@
 [
   {
+    "id": "eggless-royal-icing",
+    "name": "Eggless Royal Icing",
+    "category": "Frosting",
+    "yield": "2 cups",
+    "pan": "",
+    "temperature": "",
+    "time": "5 minutes",
+    "ingredients": [
+      "2 cups (240 g) confectioners' sugar",
+      "4-6 teaspoons (20 – 30 ml) water",
+      "4 teaspoons (20 ml) light corn syrup",
+      "1 teaspoon (5 ml) lemon juice (optional – if not using, substitute with more water)"
+    ],
+    "steps": [
+      "In a glass bowl, mix the confectioners' sugar and water until lump-free, by hand or with an electric or stand mixer.",
+      "Mix in the corn syrup until combined.",
+      "Mix in the lemon juice, or extra water if skipping the lemon.",
+      "Test the consistency by drawing the tip of a butter knife through the icing. The line should smooth out in 8–10 seconds. If too thick, add water about 1 teaspoon at a time. If too thin, add a little more sifted confectioners' sugar.",
+      "Leave white, or divide into bowls and tint with gel food coloring.",
+      "Use right away, or refrigerate up to 3 days in an airtight container with plastic wrap pressed onto the surface. Bring to room temperature and stir gently before using."
+    ],
+    "usedFor": [],
+    "source": "https://mommyshomecooking.com/eggless-royal-icing/"
+  },
+  {
     "id": "vegan-chocolate-cupcakes",
     "name": "Vegan Chocolate Cupcakes",
     "category": "Cupcakes",
