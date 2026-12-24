@@ -1,5 +1,48 @@
 [
   {
+    "id": "vegan-sugar-cookies",
+    "name": "Vegan Sugar Cookies",
+    "category": "Cookies",
+    "yield": "60 cookies",
+    "pan": "Parchment-lined baking sheets",
+    "temperature": "350°F",
+    "time": "8-10 minutes bake, plus at least 1 hour chilling",
+    "ingredients": [
+      "1 1/2 cups vegan butter, slightly softened",
+      "1 1/2 cups granulated sugar",
+      "4 tablespoons unsweetened plant milk",
+      "2 tablespoons cornstarch",
+      "2 teaspoons vanilla extract",
+      "1/2 teaspoon almond extract (optional)",
+      "4 1/2 cups all-purpose flour, divided",
+      "1 teaspoon baking powder",
+      "1 teaspoon salt",
+      "Icing: 3 cups powdered sugar",
+      "Icing: 1 teaspoon vanilla extract",
+      "Icing: 1/2 teaspoon almond extract (optional)",
+      "Icing: 2 tablespoons light corn syrup (optional, for shine)",
+      "Icing: 2-4 tablespoons unsweetened plant milk"
+    ],
+    "steps": [
+      "Beat the butter until creamy, about 1 minute. Add the sugar and beat on high for 2-3 minutes until fluffy.",
+      "Beat in the plant milk, cornstarch, vanilla and almond extract on high until combined, about 1 minute.",
+      "Add 2 cups flour, then the baking powder and salt on top. Mix on low until just combined.",
+      "Mix in 2 more cups flour on low. Add the last 1/2 cup if the dough is too wet to roll. It should look crumbly but feel like play dough in your hands.",
+      "Push the dough together and divide it into portions that are easy to roll. Roll each to 1/4 inch thick between lightly floured sheets of parchment.",
+      "Stack the sheets of dough with parchment between them and refrigerate for at least 1 hour or overnight.",
+      "Let the dough sit for 10 minutes while the oven preheats to 350°F. Line baking sheets with parchment.",
+      "Cut out shapes and place them on the baking sheets, re-rolling scraps until all the dough is used.",
+      "Bake on the middle rack for 8-10 minutes, until very lightly colored. They will look slightly underdone.",
+      "Cool on the baking sheets for 5 minutes, then cool completely on a wire rack.",
+      "Whisk the icing ingredients until smooth and glossy. Add more milk if too thick or more powdered sugar if too runny.",
+      "Ice the cooled cookies and decorate. For piping, start with 2 tablespoons milk, outline, then thin the icing and fill in. Let the icing harden for several hours."
+    ],
+    "usedFor": [
+      "60 cookies"
+    ],
+    "source": "https://www.noracooks.com/vegan-sugar-cookies/"
+  },
+  {
     "id": "lemon-raspberry-cake",
     "name": "Vegan Lemon Raspberry Cake",
     "category": "Cakes",
