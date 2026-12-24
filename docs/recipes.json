@@ -1,5 +1,32 @@
 [
   {
+    "id": "oreo-balls",
+    "name": "Oreo Balls",
+    "category": "Other",
+    "yield": "40 Oreo balls",
+    "pan": "",
+    "temperature": "",
+    "time": "1 hour 30 minutes",
+    "ingredients": [
+      "36 regular Oreo cookies (1 standard package, 14.3 ounces / 405.4 g)",
+      "8 ounces (226.8 g) full-fat brick cream cheese, softened",
+      "12.5 ounces (354.37 g) semi-sweet chocolate chips",
+      "Optional garnish: Oreo crumbs, sprinkles or melted chocolate"
+    ],
+    "steps": [
+      "Crush the whole cookies, filling included, into fine crumbs in a food processor or blender. Set aside 1 tablespoon for garnish.",
+      "Mix the remaining crumbs with the softened cream cheese for about 1 minute, until a soft, slightly sticky dough forms.",
+      "Line a baking sheet with parchment. Scoop the dough into 40 equal portions, roll into smooth balls and place on the sheet.",
+      "Cover and refrigerate for 30 to 45 minutes, or freeze for 20 minutes.",
+      "Microwave the chocolate chips in 30-second intervals, stirring after each, until smooth (about 2 minutes). If too thick, stir in 1/4 teaspoon neutral oil or coconut oil. Cool for 3 to 5 minutes.",
+      "Dip one ball at a time using a fork or dipping tool, tap off the excess and return to the sheet. Add any garnish while the chocolate is wet.",
+      "Refrigerate for 15 minutes or until set.",
+      "Store in an airtight container, with parchment between layers, in the refrigerator for up to 1.5 weeks or freeze for up to 3 months. Thaw overnight in the refrigerator."
+    ],
+    "usedFor": [],
+    "source": "https://bakingamoment.com/oreo-balls/"
+  },
+  {
     "id": "eggless-lemon-curd",
     "name": "Easy Eggless Lemon Curd",
     "category": "Fillings",
