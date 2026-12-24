@@ -1,5 +1,39 @@
 [
   {
+    "id": "vegan-chocolate-cupcakes",
+    "name": "Vegan Chocolate Cupcakes",
+    "category": "Cupcakes",
+    "yield": "12 cupcakes",
+    "pan": "12-cup cupcake tray with liners",
+    "temperature": "350°F (180°C)",
+    "time": "20 minutes",
+    "ingredients": [
+      "1 ½ cups all-purpose flour (188g)",
+      "½ cup unsweetened cocoa powder (43g)",
+      "½ cup white granulated sugar (100g)",
+      "½ cup light brown sugar (100g)",
+      "1 tsp baking soda",
+      "½ tsp salt",
+      "1 cup soy milk or other non-dairy milk (240ml)",
+      "2 tsp vanilla extract",
+      "⅓ cup canola or vegetable oil (80ml)",
+      "3 Tbsp mashed banana",
+      "1 Tbsp lemon juice"
+    ],
+    "steps": [
+      "Preheat the oven to 350°F (180°C) and line a cupcake tray with liners.",
+      "Sift the flour and cocoa into a mixing bowl. Add both sugars, the baking soda and salt, and mix.",
+      "Add the soy milk, vanilla, oil, mashed banana and lemon juice. Hand whisk until just combined with no big lumps.",
+      "Divide the batter evenly between the 12 liners.",
+      "Bake for 20 minutes, or until a toothpick inserted into the center of a cupcake comes out clean.",
+      "Let cool for a few minutes, then move the cupcakes to a wire rack to cool completely."
+    ],
+    "usedFor": [
+      "12 cupcakes, no frosting"
+    ],
+    "source": "https://lovingitvegan.com/vegan-chocolate-cupcakes/"
+  },
+  {
     "id": "vegan-sugar-cookies",
     "name": "Vegan Sugar Cookies",
     "category": "Cookies",
