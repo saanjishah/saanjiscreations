@@ -1,5 +1,56 @@
 [
   {
+    "id": "lemon-raspberry-cake",
+    "name": "Vegan Lemon Raspberry Cake",
+    "category": "Cakes",
+    "yield": "",
+    "pan": "2 x 9-inch round cake pans",
+    "temperature": "180°C fan",
+    "time": "25–30 minutes",
+    "ingredients": [
+      "360 g dairy-free milk",
+      "1.5 tsp apple cider vinegar",
+      "338 g all-purpose flour",
+      "17 g baking powder",
+      "4 g salt",
+      "0.75 tsp bicarbonate of soda",
+      "300 g caster sugar",
+      "Zest of 3 lemons",
+      "90 g sunflower oil",
+      "225 g fresh raspberries",
+      "3 tbsp flour mixture (reserved from above) for coating raspberries",
+      "7.5 tbsp raspberry jam",
+      "510 g dairy-free butter",
+      "450 g icing sugar",
+      "1 tbsp lemon juice",
+      "Zest of 1.5 lemons for buttercream",
+      "12–15 fresh raspberries for decoration",
+      "Zest of 1.5 lemons for topping"
+    ],
+    "steps": [
+      "Preheat the oven to 180°C fan and line two 9-inch round cake pans with greaseproof paper.",
+      "Add the dairy-free milk and apple cider vinegar to a jug or bowl and whisk to combine. Set aside for 5–10 minutes to curdle and form vegan buttermilk.",
+      "Whisk together the all-purpose flour, baking powder, salt and bicarbonate of soda. In a separate bowl, rub the caster sugar and lemon zest together with your fingertips, then add to the dry ingredients and stir to combine.",
+      "Add the vegan buttermilk and sunflower oil to the dry ingredients. Mix until a batter forms.",
+      "Coat the raspberries in the reserved flour mixture. Gently fold them into the cake batter without overmixing.",
+      "Divide the batter evenly between the prepared cake pans. Tap the pans gently on the worktop to remove air bubbles.",
+      "Bake in the middle of the oven for 25–30 minutes, or until a toothpick inserted into the centre comes out clean and the cakes spring back to the touch.",
+      "Allow the cakes to cool in their pans for 10 minutes, then remove and transfer to a cooling rack to cool completely. For extra moisture, store in a sealed container overnight before decorating.",
+      "Prepare the raspberry jam by transferring it into a piping bag and snipping off the tip.",
+      "In a large mixing bowl, whip the dairy-free butter on high speed until pale. Sift in the icing sugar and add the lemon juice and lemon zest. Whip until thick and creamy. If too thick, add a little more lemon juice; if too thin, add a little more butter.",
+      "Place one cake layer on a serving plate. Pipe a ring of buttercream around the outside and another in the middle, then pipe raspberry jam between the buttercream rings.",
+      "Place the second cake layer on top and press gently to secure. Coat the entire cake with a thin layer of buttercream to create a crumb coat. Refrigerate for 10–15 minutes to set.",
+      "Remove from the fridge and apply a thicker second layer of buttercream. Smooth the sides with a cake scraper or spatula.",
+      "Use the back of a spoon or spatula to swipe raspberry jam over the sides of the cake for a decorative effect.",
+      "Transfer the remaining buttercream into a piping bag fitted with a star tip. Pipe swirls around the top edge and decorate with fresh raspberries.",
+      "Finish with fresh lemon zest, slice and enjoy."
+    ],
+    "usedFor": [
+      "2 layers of a 9-inch cake"
+    ],
+    "source": "https://www.thelittleblogofvegan.com/2023/08/vegan-lemon-and-raspberry-cake.html"
+  },
+  {
     "id": "vegan-matcha-cookies",
     "name": "Vegan Matcha Cookies",
     "category": "Cookies",
