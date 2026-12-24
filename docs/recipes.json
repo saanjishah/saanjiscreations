@@ -1,5 +1,37 @@
 [
   {
+    "id": "eggless-chocolate-chunk-cookie-cake",
+    "name": "Eggless Chocolate Chunk Cookie Cake",
+    "category": "Cookies",
+    "yield": "1 cookie cake (6-inch)",
+    "pan": "6-inch skillet",
+    "temperature": "350°F",
+    "time": "20 minutes",
+    "ingredients": [
+      "3 tbsp butter, softened",
+      "5 tbsp powdered sugar",
+      "3/4 tbsp granulated sugar",
+      "1/2 tsp vanilla essence",
+      "1/2 cup all-purpose flour",
+      "1 tbsp cornstarch",
+      "1/4 tsp baking soda",
+      "2 tbsp milk",
+      "1/4 cup + 2 tbsp roughly chopped chocolate"
+    ],
+    "steps": [
+      "Preheat the oven to 350°F.",
+      "Beat the butter, powdered sugar and granulated sugar until light and creamy, then mix in the vanilla.",
+      "Sift in the flour, cornstarch and baking soda. Add the milk a little at a time and mix just until a soft dough forms.",
+      "Fold in most of the chocolate. Press the dough evenly into the skillet and scatter the remaining chocolate on top.",
+      "Bake for 20 minutes, until the edges are golden and the center is still slightly soft.",
+      "Let cool in the skillet until firm, then slice."
+    ],
+    "usedFor": [
+      "1 cookie cake in a 6-inch skillet"
+    ],
+    "source": "https://www.youtube.com/watch?v=lWN5kckKDSk"
+  },
+  {
     "id": "tiramisu",
     "name": "Tiramisu",
     "category": "Other",
